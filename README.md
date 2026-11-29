@@ -15,21 +15,21 @@ We discover vulnerabilities the world hasn’t seen before, helping you eliminat
 
 #### What We Offer
 
-Find Novel Vulnerabilities - expose weaknesses that have never been documented.  
-Reverse Engineer & Analyse - dissect software, firmware, and systems to identify hidden risks.  
-Validate Exploitability - develop proof-of-concept exploits to assess real-world threats.
+1. **Find Novel Vulnerabilities -** expose weaknesses that have never been documented.  
+2. **Reverse Engineer & Analyse -** dissect software, firmware, and systems to identify hidden risks.  
+3. **Validate Exploitability -** develop proof-of-concept exploits to assess real-world threats.
 
 #### Who Needs This
 
-Developers & Tech Companies - secure software before deployment by uncovering vulnerabilities.  
-Critical Infrastructure & High-Security Sector - identify hidden threats in proprietary or legacy systems where patching is complex or impossible.  
-Specialised Research Organisations - conduct deep technical assessments that support strategic cybersecurity capabilities.
+1. **Developers & Tech Companies -** secure software before deployment by uncovering vulnerabilities.  
+2. **Critical Infrastructure & High-Security Sector -** identify hidden threats in proprietary or legacy systems where patching is complex or impossible.  
+3. **Specialised Research Organisations -** conduct deep technical assessments that support strategic cybersecurity capabilities.
 
 #### Why Clients Trust Us
 
-Beyond Known Threats - we don’t just scan for existing CVEs - we discover and responsibly disclose new ones.  
-In-Depth Security Analysis - investigate system internals to uncover vulnerabilities that evade automated scans.  
-Actionable Insights - backed by real-world experience, we deliver proof-of-concept exploits and clear, up-to-date remediation strategies.
+1. **Beyond Known Threats -** we don’t just scan for existing CVEs - we discover and responsibly disclose new ones.  
+2. **In-Depth Security Analysis -** investigate system internals to uncover vulnerabilities that evade automated scans.  
+3. **Actionable Insights -** backed by real-world experience, we deliver proof-of-concept exploits and clear, up-to-date remediation strategies.
 
 ### Support & Sponsorship ###
 
