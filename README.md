@@ -7,8 +7,6 @@ FUN FACT #2: I'm on the [TryHackMe](https://tryhackme.com/p/z0mb13w4r) UK Wall o
 FUN FACT #3: The Lord of the Rings is my favourite books and movie trilogy.  
 FUN FACT #4: At one of my previous jobs, I had the luck and privilege to do vulnerability security research on software that would run inside a nuclear reactor.
 
-[Sign up now for my free security reports, advice, important news and find out what I wish they taught me in college!](https://mailchi.mp/uber-techie.co.uk/github-newsletter)
-
 ### Vulnerability Research
 
 We discover vulnerabilities the world hasn’t seen before, helping you eliminate critical flaws before they could pose a risk. Using advanced techniques like white-box audits, reverse engineering, and fuzzing, we focus on finding novel, previously unknown issues that traditional testing cannot reveal.
@@ -30,6 +28,10 @@ We discover vulnerabilities the world hasn’t seen before, helping you eliminat
 1. **Beyond Known Threats -** we don’t just scan for existing CVEs - we discover and responsibly disclose new ones.  
 2. **In-Depth Security Analysis -** investigate system internals to uncover vulnerabilities that evade automated scans.  
 3. **Actionable Insights -** backed by real-world experience, we deliver proof-of-concept exploits and clear, up-to-date remediation strategies.
+
+[Sign up now](https://mailchi.mp/uber-techie.co.uk/github-newsletter) for the free newsletter with security reports, advice, and important news!
+
+Contact us to strengthen your organisation’s defences today! Drop me an email: enquiries@uber-techie.co.uk
 
 ### Support & Sponsorship ###
 
