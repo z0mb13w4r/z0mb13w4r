@@ -15,20 +15,20 @@ We discover vulnerabilities the world hasn’t seen before, helping you eliminat
 
 #### What We Offer
 
-**Find Novel Vulnerabilities -** expose weaknesses that have never been documented.
-**Reverse Engineer & Analyse -** dissect software, firmware, and systems to identify hidden risks.
+**Find Novel Vulnerabilities -** expose weaknesses that have never been documented.  
+**Reverse Engineer & Analyse -** dissect software, firmware, and systems to identify hidden risks.  
 **Validate Exploitability -** develop proof-of-concept exploits to assess real-world threats.
 
 #### Who Needs This
 
-**Developers & Tech Companies -** secure software before deployment by uncovering vulnerabilities.
-**Critical Infrastructure & High-Security Sector -** identify hidden threats in proprietary or legacy systems where patching is complex or impossible.
+**Developers & Tech Companies -** secure software before deployment by uncovering vulnerabilities.  
+**Critical Infrastructure & High-Security Sector -** identify hidden threats in proprietary or legacy systems where patching is complex or impossible.  
 **Specialised Research Organisations -** conduct deep technical assessments that support strategic cybersecurity capabilities.
 
 #### Why Clients Trust Us
 
-**Beyond Known Threats -** we don’t just scan for existing CVEs - we discover and responsibly disclose new ones.
-**In-Depth Security Analysis -** investigate system internals to uncover vulnerabilities that evade automated scans.
+**Beyond Known Threats -** we don’t just scan for existing CVEs - we discover and responsibly disclose new ones.  
+**In-Depth Security Analysis -** investigate system internals to uncover vulnerabilities that evade automated scans.  
 **Actionable Insights -** backed by real-world experience, we deliver proof-of-concept exploits and clear, up-to-date remediation strategies.
 
 ### Support & Sponsorship ###
