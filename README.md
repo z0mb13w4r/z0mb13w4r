@@ -29,7 +29,7 @@ We discover vulnerabilities the world hasn’t seen before, helping you eliminat
 2. **In-Depth Security Analysis -** investigate system internals to uncover vulnerabilities that evade automated scans.  
 3. **Actionable Insights -** backed by real-world experience, we deliver proof-of-concept exploits and clear, up-to-date remediation strategies.
 
-[Sign up now](https://mailchi.mp/uber-techie.co.uk/github-newsletter) for the free newsletter with security reports, advice, and important news!
+[Sign up now](https://mailchi.mp/uber-techie.co.uk/github-newsletter) for the free newsletter for the latest news, security reports, advice and ruminations!
 
 Contact us to strengthen your organisation’s defences today! Drop me an email: enquiries@uber-techie.co.uk
 
