@@ -7,7 +7,7 @@ FUN FACT #2: I'm on the [TryHackMe](https://tryhackme.com/p/z0mb13w4r) UK Wall o
 FUN FACT #3: The Lord of the Rings is my favourite books and movie trilogy.  
 FUN FACT #4: At one of my previous jobs, I had the luck and privilege to do vulnerability security research on software that would run inside a nuclear reactor.
 
-### Vulnerability Research
+### IoT Vulnerability Security Research
 
 We discover vulnerabilities the world hasn’t seen before, helping you eliminate critical flaws before they could pose a risk. Using advanced techniques like white-box audits, reverse engineering, and fuzzing, we focus on finding novel, previously unknown issues that traditional testing cannot reveal.
 
@@ -55,19 +55,28 @@ These problems are solved by [READ MORE...](https://github.com/z0mb13w4r/objtool
 6. Scripts and plugins to automate **Network Analysis**.
 7. Manuals **REMnux Handbook**, **IoT Handbook** and **IoT Workbook**.
 
+### [vuln-research](https://github.com/z0mb13w4r/vuln-research)
+
+This is a collection of vulnerability security research assessments and exploits containing [READ MORE...](https://github.com/z0mb13w4r/vuln-research):
+
+1. Information Gathering and Reconnaissance.
+2. Obtaining Firmware, Analysing Firmware.
+3. Extracting the Filesystem.
+4. Analysing Filesystem Contents.
+
 ### [malware-samples](https://github.com/z0mb13w4r/malware-samples)
 
-A collection of live malware for education and investigation purposes only for professionals who are interested in malware analysis, prevention and containment. [READ MORE...](https://github.com/z0mb13w4r/malware-samples)
+This is a collection of live malware for education and investigation purposes only for professionals who are interested in malware analysis, prevention and containment. [READ MORE...](https://github.com/z0mb13w4r/malware-samples)
 
 ### [yara-rules](https://github.com/z0mb13w4r/yara-rules)
 
-A collection of YARA rules to identify and classify malware families. They act as a "swiss knife" for security researchers, facilitating static analysis to detect specific malware variants through meta, string, and condition sections. [READ MORE...](https://github.com/z0mb13w4r/yara-rules)
+This is a collection of YARA rules to identify and classify malware families. They act as a "swiss knife" for security researchers, facilitating static analysis to detect specific malware variants through meta, string, and condition sections. [READ MORE...](https://github.com/z0mb13w4r/yara-rules)
 
 ### [code-samples](https://github.com/z0mb13w4r/code-samples)
 
-This is collection source-code snippets that can be compiled as ELF (Executable and Linkable Format) format, PE (Portable Executable) format, x86, x86-64, ARM, ARM Thumb, AARCH64, MIPS and RISC-V assembly language to practice binary analysis. [READ MORE...](https://github.com/z0mb13w4r/code-samples)
+This is a collection source-code snippets that can be compiled as ELF (Executable and Linkable Format) format, PE (Portable Executable) format, x86, x86-64, ARM, ARM Thumb, AARCH64, MIPS and RISC-V assembly language to practice binary analysis. [READ MORE...](https://github.com/z0mb13w4r/code-samples)
 
 ### [java-tutorials](https://github.com/z0mb13w4r/java-tutorials)
 
-A collection of examples to help a person learn the basics of Java. [READ MORE...](https://github.com/z0mb13w4r/java-tutorials)
+This is a collection of examples to help a person learn the basics of Java. [READ MORE...](https://github.com/z0mb13w4r/java-tutorials)
 
