@@ -63,6 +63,7 @@ This is a collection of vulnerability security research assessments and exploits
 2. Obtaining Firmware, Analysing Firmware.
 3. Extracting the Filesystem.
 4. Analysing Filesystem Contents.
+5. Emulating Firmware.
 
 ### [malware-samples](https://github.com/z0mb13w4r/malware-samples)
 
