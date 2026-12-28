@@ -59,11 +59,15 @@ These problems are solved by ([READ MORE...](https://github.com/z0mb13w4r/objtoo
 
 This is a collection of vulnerability security research assessments and exploits containing ([READ MORE...](https://github.com/z0mb13w4r/vuln-research)):
 
+#### OWASP Firmware Security Testing Methodology
+
 1. Information Gathering and Reconnaissance.
 2. Obtaining Firmware, Analysing Firmware.
-3. Extracting the Filesystem.
-4. Analysing Filesystem Contents.
-5. Emulating Firmware.
+3. Analyzing Firmware.
+4. Extracting the Filesystem.
+5. Analysing Filesystem Contents.
+6. Emulating Firmware.
+7. Dynamic Analysis.
 
 ### [malware-samples](https://github.com/z0mb13w4r/malware-samples)
 
